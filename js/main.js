@@ -34,14 +34,14 @@ window.addEventListener("scroll", () => {
 
   // 🔹 Officer List
   const officers = [
-    { title: "Worshipful Master", name: "Dale Green" },
-    { title: "Senior Warden", name: "Rufus Rogers" },
-    { title: "Junior Warden", name: "Ryan Franklin" },
-    { title: "Senior Deacon", name: "Bo Huff" },
-    { title: "Junior Deacon", name: "Michael Kissel" },
-    { title: "Senior Steward", name: "Zack Hinnant" },
-    { title: "Junior Steward", name: "Mark Henson" },
-    { title: "Tyler", name: "Steve Bowers" },
+    { title: "Worshipful Master", name: "Rufus Rogers" },
+    { title: "Senior Warden", name: "Ryan Franklin" },
+    { title: "Junior Warden", name: "Bo Huff" },
+    { title: "Senior Deacon", name: "Michael Kissel" },
+    { title: "Junior Deacon", name: "Mark Henson" },
+    { title: "Senior Steward", name: "Steve Bowers" },
+    { title: "Junior Steward", name: "Dean Thrasher" },
+    { title: "Tyler", name: "Rick Morris" },
     { title: "Secretary", name: "Brad Johnson" },
     { title: "Treasurer", name: "Tony Keys" },
     { title: "Chaplain", name: "Cledus Jones" },
