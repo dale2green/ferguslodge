@@ -196,6 +196,32 @@ main {
   color: var(--text-color-t1);
 }
 
+/* Scholarship Application Download */
+
+.event-download {
+    margin-top: 1.25rem;
+}
+
+.event-download a {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--bg);
+    color: #fff;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.event-download a:hover {
+    background-color: #1554d1;
+}
+
+.event-download a:focus-visible {
+    outline: 2px solid #222;
+    outline-offset: 3px;
+}
+
 /* MORE INFO SECTION */
 .more-info-details {
   margin-top: 1.5rem;

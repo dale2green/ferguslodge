@@ -71,27 +71,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const events = [
       {
-            title: "BBQ and Stew Cooking",
-            date: "October 24, 2026",
-            time: "BBQ and Stew will be ready 12 noon",
+            title: "Fergus Lodge Scholarship Program",
+            date: "December 19, 2026",
+            time: "6:00pm",
             desc: [
-                "Contact us to get your order placed.",
-                "BBQ and Stew sell out quickly",
-                "Orders have to be placed by October 19, 2026 "
+                "The Fergus Lodge Scholarship Program is now accepting applications for the upcoming year.",
+        "This opportunity is available to Fergus Lodge members and their families.",
+        "Certain eligibility requirements and conditions apply.",
+        "Download the scholarship application below."
             ],
+            download: {
+              "label": "application here",
+              "file": "../downloads/fergus_scholarship_app.pdf"},
             type: "light"
         },
-        // {
-        //     title: "Fish Fry",
-        //     date: "July 18, 2026",
-        //     time: "Plates served from 11:00 AM - 2:00 PM",
-        //     desc: [
-        //         "Come out and Support Country Kids Fund Raiser.",
-        //         "Eat in or Take Out.",
-        //         "Plates will consist of: Fish, Slaw, Fries, Hush Puppies, Drink"
-        //     ],
-        //     type: "light"
-        // },
         {
             title: "Family Night Dinner",
             date: "August 15, 2026",
@@ -136,6 +129,14 @@ document.addEventListener("DOMContentLoaded", () => {
             const descHTML = event.desc
                 .map(line => `${line}<br>`)
                 .join("");
+            // Generate a download link when an event has an attachment
+            const downloadHTML = event.download?.file
+                ? `<p class="event-download">
+                    <a href="${event.download.file}" download>
+                        ${event.download.label || "Download File"}
+                    </a>
+                  </p>`
+                : "";
 
             const eventHTML = `
                 <section class="${sectionClass}">
@@ -147,6 +148,7 @@ document.addEventListener("DOMContentLoaded", () => {
                                 <strong>Time:</strong> ${event.time}
                             </p>
                             <p class="event-desc">${descHTML}</p>
+                            ${downloadHTML}
                         </div>
                     </div>
                 </section>
