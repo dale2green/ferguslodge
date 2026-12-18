@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fergus Lodge #135 | Calendar</title>
+
+    <!-- Existing Styles -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Calendar Styles -->
+    <link rel="stylesheet" href="../css/calendar.css">
+
+    <!-- JavaScript -->
+    <script src="../js/main.js" defer></script>
+    <script src="../js/calendar.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="nav">
+
+            <a class="logo" href="../index.html#home">
+                Fergus #135
+            </a>
+
+            <button class="nav-toggle" type="button"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#dues" class="nav-link">Pay Dues</a></li>
+                <li><a href="../index.html#officers" class="nav-link">Officers</a></li>
+                <li><a href="./events.html" class="nav-link">Events</a></li>
+                <li><a href="./calendar.html" class="nav-link active" aria-current="page">Calendar</a></li>
+                <li><a href="../index.html#more-info" class="nav-link">About</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    // <!-- MAIN CONTENT -->
+    <main class="calendar-page">
+
+        <!-- PAGE INTRO -->
+        <section class="calendar-intro">
+            <h1>Fergus Lodge Calendar</h1>
+            <p>
+                Stay informed about upcoming lodge meetings,
+                activities, and special events.
+            </p>
+        </section>
+
+        <!-- MONTHLY CALENDAR -->
+        <section class="calendar-section">
+
+            <div class="calendar-container">
+
+                <!-- Month Navigation -->
+                <div class="calendar-navigation">
+
+                    <button id="prev-month" type="button"
+                            aria-label="Previous month">
+                        &#10094;
+                    </button>
+
+                    <h2 id="calendar-month"></h2>
+
+                    <button id="next-month" type="button"
+                            aria-label="Next month">
+                        &#10095;
+                    </button>
+
+                </div>
+                <!-- Return to Today -->
+                <div class="calendar-today-container">
+                    <button id="today-btn" type="button">
+                        Today
+                    </button>
+                </div>
+
+                <!-- Calendar Weekdays -->
+                <div class="calendar-weekdays">
+                    <span>Sun</span>
+                    <span>Mon</span>
+                    <span>Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                    <span>Sat</span>
+                </div>
+
+                <!-- JavaScript Generates Calendar Days -->
+                <div id="calendar-days" class="calendar-days"></div>
+
+            </div>
+
+        </section>
+
+        <!-- SELECTED DATE EVENTS -->
+        <section class="calendar-details">
+
+            <h2 id="selected-date">Select a Date</h2>
+
+            <div id="selected-events" aria-live="polite">
+                <p>
+                    Select a date on the calendar to view
+                    scheduled lodge activities.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- UPCOMING EVENTS -->
+        <section class="upcoming-events">
+
+            <h2>Upcoming Lodge Events</h2>
+
+            <div id="upcoming-events-list"></div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer section-light">
+
+        <div class="footer-container">
+
+            <p class="footer-title">
+                Fergus Lodge #135 • Loganville, Georgia
+            </p>
+
+            <p class="footer-sub">
+                Chartered in 1850 • Under the Grand Lodge of Georgia
+            </p>
+
+            <p class="footer-copy">
+                © <span id="year"></span>
+                Fergus Lodge #135. All Rights Reserved.
+            </p>
+
+            <p class="footer-sm">
+                Designed by: Mimosa Services<br>
+                by: taterhead
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

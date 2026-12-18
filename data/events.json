@@ -1,0 +1,36 @@
+{
+    "events": [
+        {
+            "title": "Brunswick Stew Cooking",
+            "date": "2026-12-19",
+            "time": "12:00 PM",
+            "location": "Fergus Lodge #135",
+            "description": "Fergus Lodge end-of-year Brunswick Stew cooking. Stew will be ready at approximately 12 noon. All funds raised will benefit local charities."
+        },
+        {
+            "title": "Fergus Lodge Scholarship Program",
+            "date": "2026-12-16",
+            "time": "12:00 PM",
+            "location": "Fergus Lodge #135",
+            "description": "The Fergus Lodge Scholarship Program is now open for the upcoming year. This opportunity is available to Fergus Lodge members and their families. Certain eligibility requirements and conditions apply.",
+            "download": {
+                "label": "application here",
+                "file": "../downloads/fergus_scholarship_app.pdf"
+            }
+        },
+        {
+            "title": "Past Masters Night",
+            "date": "2026-10-14",
+            "time": "06:00 PM",
+            "location": "Fergus Lodge #135",
+            "description": "A special evening honoring our Past Masters and their service to the lodge. Family is invited for supper."
+        },
+        {
+            "title": "Annual Communication and Officer Elections",
+            "date": "2026-12-17",
+            "time": "06:30 PM",
+            "location": "Fergus Lodge #135",
+            "description": "We will have our Annual Communication and Officer Elections."
+        }
+    ]
+}
